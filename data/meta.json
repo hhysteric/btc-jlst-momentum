@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:06:38.470793+00:00",
+  "generated_at": "2026-12-10T14:18:39.657804+00:00",
   "source": "Binance BTCUSDT",
   "model": "JLST Reversal-Momentum Composite (BTC Specialized)",
   "paper": "Jegadeesh, Luo, Subrahmanyam & Titman (2025, RFS)",
@@ -9,7 +9,7 @@
     "monthly"
   ],
   "v2_available": true,
-  "funding_records": 7942,
-  "funding_last_ts": 1796803200000,
-  "funding_stale_days": 0.13
+  "funding_records": 7945,
+  "funding_last_ts": 1796889600001,
+  "funding_stale_days": 0.26
 }
